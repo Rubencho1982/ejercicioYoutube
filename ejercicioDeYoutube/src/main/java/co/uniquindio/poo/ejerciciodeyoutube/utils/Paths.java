@@ -1,0 +1,6 @@
+package co.uniquindio.poo.ejerciciodeyoutube.utils;
+
+public class Paths {
+
+    public static final String GESTIONAR_ESTUDIANTES_VIEW =   "../crudEstudiante.fxml";
+}
